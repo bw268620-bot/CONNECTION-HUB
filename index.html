@@ -1,0 +1,25 @@
+<!doctype html><html lang="sw"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CONNECTION HUB</title>
+<meta name="theme-color" content="#000000"><link rel="manifest" href="manifest.json"><link rel="icon" href="logo.svg"><link rel="apple-touch-icon" href="icon-192.png">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@600;800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--g:#d9b45a;--gl:#f6e3a1;--k:#000;--c:#15120b;--t:#f4efe2;--m:#a99f86}
+*{box-sizing:border-box}body{margin:0;background:var(--k);color:var(--t);font:16px/1.5 Figtree,sans-serif}
+header,main,footer{max-width:1000px;margin:auto;padding:14px}header{display:flex;align-items:center;gap:10px;flex-wrap:wrap}header img{width:40px}
+h1,h2,h3,.b{font-family:'Bodoni Moda',serif;color:var(--gl);margin:.4em 0}.b{margin-right:auto}
+a{color:var(--g)}nav{display:flex;gap:14px;flex-wrap:wrap;width:100%}
+.hero{text-align:center;padding:56px 10px;border-block:1px solid var(--g);background:radial-gradient(ellipse at 50% 0,#6b521b,#000 70%)}
+.hero h1{font-size:clamp(2.2rem,11vw,4.5rem);line-height:1.05}
+button,.btn,input,select,textarea{font:inherit;border-radius:4px;padding:11px;border:1px solid #5c4a20;background:var(--c);color:var(--t)}
+input,select,textarea{width:100%;margin:5px 0}
+button,.btn{background:linear-gradient(#f6e3a1,#c69a38);color:#000;font-weight:600;cursor:pointer;border:0;text-decoration:none;display:inline-block;margin:4px 4px 4px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.card{border-bottom:1px solid #5c4a20;padding-bottom:12px}img.th,video{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--c)}
+.box{background:var(--c);border:1px solid var(--g);padding:14px;margin:12px 0;overflow-wrap:anywhere}.num{font-size:2.2rem;color:var(--gl);font-weight:600}
+small,footer{color:var(--m)}#msg{position:fixed;bottom:10px;left:10px;right:10px;background:var(--gl);color:#000;padding:12px;display:none;z-index:9}
+.wrap{position:relative}.wm{position:absolute;top:8px;right:8px;opacity:.45;pointer-events:none;font-size:12px}
+</style></head><body>
+<header><img src="logo.svg" alt="Nembo"><span class="b">CONNECTION HUB</span><button id="inst" hidden>Sakinisha App</button><nav id="nav"></nav></header>
+<main id="app">Inapakia...</main><div id="msg" role="status"></div>
+<footer>© CONNECTION HUB. Mmiliki: DIRECTOR MICHAEL.<br><a href="#masharti">Masharti ya matumizi</a></footer>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="config.js"></script><script src="app.js"></script></body></html>
